@@ -1,5 +1,5 @@
 # GoCortex Broken Bank Localisation Configuration
-country_code: "AU"
+country_code: "US"
 currency_symbol: "$"
 date_format: "YYYY-MM-DD"
 support_phone: "+61 3 8123 4567"
